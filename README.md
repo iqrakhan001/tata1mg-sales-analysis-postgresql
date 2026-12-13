@@ -45,3 +45,27 @@ The dataset was obtained from the following educational tutorial:
 - `SQL_Queries/` – Contains the SQL analysis file.
 - `Dataset/` – Contains the dataset SQL file, if redistribution is permitted.
 - `README.md` – Project documentation.
+
+  ## Analysis Results
+
+### 1. October 2026 Order Performance
+
+![Total Orders](01-total-orders.webp.png)
+
+![Delivered Orders](02-delivered-orders.webp.png)
+
+![Revenue](03-revenue.webp.png)
+
+![Average Order Value](04-average-order-value.webp.png)
+
+### 2. Top 10 Cities by Orders
+
+![Top 10 Cities](05-top-10-cities.webp.png)
+
+### 3. Express Delivery Performance
+
+![Express Delivery Analysis](06-express-delivery-analysis.webp.png)
+
+### 4. Year-over-Year Sales by Region
+
+![Regional Sales Growth](07-yoy-sales-by-region.webp.png)
