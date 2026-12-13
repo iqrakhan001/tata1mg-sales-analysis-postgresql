@@ -9,7 +9,16 @@ This project focuses on analyzing a simulated e-commerce and healthcare dataset 
 - SQL
 
 ## Dataset
-The dataset contains simulated data for Tata 1mg-style business operations, including customers, cities, orders, products, order items, lab bookings, and consultations.
+## Dataset
+
+The project uses a simulated dataset containing information about customers, cities, orders, products, lab bookings, and consultations.
+
+The dataset was obtained from the following educational tutorial:
+
+**Creator:** @analyticswithayushi  
+**Source:** https://www.youtube.com/watch?v=bTH7UHtlyOk&t=2402s
+
+*Note: The dataset file is not included in this repository. It is not official Tata 1mg data.*
 
 **Note:** This is a teaching dataset and is not official Tata 1mg data.
 
